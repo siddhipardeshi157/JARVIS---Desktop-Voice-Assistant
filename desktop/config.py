@@ -1,0 +1,4 @@
+JARVIS_NAME = "JARVIS"
+WAKE_WORD = "jarvis"
+
+DEBUG_MODE = True
